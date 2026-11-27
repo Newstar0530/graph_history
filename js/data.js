@@ -22,6 +22,7 @@
  *      location  city / area
  *      year      when it was built
  *      story     the history behind it — an array of paragraphs
+ *      focus     optional: which part to keep when the photo is cropped, e.g. "75% 50%"
  */
 
 const TRAVELS = {
@@ -96,6 +97,137 @@ const TRAVELS = {
           "Duke Wilhelm V of Bavaria built St. Michael's for the Jesuits. It is the largest Renaissance church north of the Alps and a landmark of the Counter-Reformation.",
           "In 1590, during construction, the original tower collapsed. The duke took it as a sign from heaven and ordered the church enlarged. Its barrel vault spans about 20 metres without supports — only St. Peter's in Rome has a larger one.",
           "Between the two main doors, a bronze Archangel Michael defeats a demon. Down in the crypt lies Ludwig II, Bavaria's “fairy-tale king”."
+        ]
+      }
+    ]
+  },
+
+  Netherlands: {
+    name: "Netherlands",
+    flag: "🇳🇱",
+    lat: 52.09, lng: 5.12,
+    visited: "Utrecht & Amsterdam",
+    intro: "Utrecht, where a cathedral tower has stood alone since a storm took its nave in 1674, and Amsterdam's red-brick landmarks, from a Gothic-style post office to the stock exchange that pointed architecture toward the modern age.",
+    photos: [
+      {
+        src: "photos/netherlands/magna-plaza.jpg",
+        title: "Magna Plaza",
+        location: "Nieuwezijds Voorburgwal, Amsterdam",
+        year: "1895–1899",
+        story: [
+          "Behind the Royal Palace on Dam Square stands Amsterdam's former main post office, built between 1895 and 1899 to a design by Cornelis Hendrik Peters. It served both as the public post office and as the headquarters of the national postal service.",
+          "Its striped red brick and pale stone, stepped gables and pointed towers made the style so recognisable it was nicknamed \"Post Office Gothic\". Amsterdammers also called it \"Perenburg\", Pear Castle, after the pear-shaped tops of its towers.",
+          "The building has been a national monument since 1974. Around 1990–1992 it was converted into Magna Plaza, the city's first indoor shopping centre, which is why the banner outside reads \"since 1899\"."
+        ]
+      },
+      {
+        src: "photos/netherlands/dom-tower-dusk.jpg",
+        title: "Dom Tower (Domtoren)",
+        location: "Domplein, Utrecht",
+        year: "1321–1382",
+        story: [
+          "Built between 1321 and 1382 to a design by John of Hainaut, the Dom Tower rises about 112 metres. It is the tallest church tower in the Netherlands, and 465 steps lead to the top.",
+          "It was meant to be the bell tower of St. Martin's Cathedral. On 1 August 1674 a violent storm brought down the cathedral's unfinished nave, but the tower survived. The nave was never rebuilt, so the tower has stood on its own ever since, with a square where the church once was.",
+          "Inside hang 14 swinging bells weighing about 32 tonnes in all, still rung by hand by Utrecht's bell-ringers' guild. The largest, Salvator, was cast by Geert van Wou in 1505 and weighs over 8,000 kilograms. There is also a 50-bell carillon whose core dates from 1664, cast by the Hemony brothers."
+        ]
+      },
+      {
+        src: "photos/netherlands/domplein-statue.jpg",
+        title: "Resistance Monument, Domplein",
+        location: "Domplein, Utrecht",
+        year: "1949",
+        story: [
+          "This limestone woman carrying a torch is Utrecht's Resistance Monument, by sculptor Corinne Franzen-Heslenfeld. Prince Bernhard unveiled it on 4 May 1949, and the city's Remembrance Day ceremony is held here every year.",
+          "The sculptor chose a woman on purpose, to honour the important role women played in the wartime Resistance. Locals affectionately nickname her \"Mien with her ice-cream cone\", because of the shape of the torch.",
+          "Behind her is the closing wall of the Domkerk. The church you see today is only its choir and transept: the nave that once linked it to the tower collapsed in the 1674 storm. The giant printed banner of a Gothic interior seems to fill that missing space, and coloured paving across the square traces where the nave's walls and pillars once stood."
+        ]
+      },
+      {
+        src: "photos/netherlands/academiegebouw.jpg",
+        title: "University Hall & Count John of Nassau",
+        location: "Domplein, Utrecht",
+        year: "Hall 1891–1894 · statue 1883",
+        story: [
+          "Utrecht University's ceremonial home, the Academiegebouw, has a neo-Renaissance front built between 1891 and 1894 by master builders Eugen Gugel and F.J. Nieuwenhuis. PhD defences and graduations are still held here.",
+          "Its oldest part is far older: the Aula, once the Great Chapter House of the cathedral, dating from 1462. In 1579 the Union of Utrecht was signed in this hall, an alliance often seen as the beginning of the Dutch state. The university itself was founded in 1636.",
+          "The bronze statue in front, by Jean Theodore Stracké (1883), is Count John VI of Nassau-Dillenburg, a younger brother of William of Orange. He was the driving force behind the Union of Utrecht, which is why he stands beside the hall where it was signed."
+        ]
+      },
+      {
+        src: "photos/netherlands/beurs-van-berlage.jpg",
+        title: "Beurs van Berlage",
+        location: "Damrak, Amsterdam",
+        year: "1898–1903",
+        story: [
+          "Hendrik Petrus Berlage designed this former commodity exchange, built between 1898 and 1903 and opened by Queen Wilhelmina. He turned away from ornate historical styles toward honest, visible brick and steel, and the building is seen as a turning point toward modern Dutch architecture.",
+          "The tower clock reads \"BEIDT UW TIJD\", roughly \"Bide your time\", a line by the poet Albert Verwey. It is often read as a quiet warning to the traders inside.",
+          "Trading eventually moved out, and today it is a venue for concerts, exhibitions and conferences. In 2002 the civil wedding of Willem-Alexander and Máxima took place here. The slender spire in the background is most likely the tower of the Oude Kerk, Amsterdam's oldest church."
+        ]
+      }
+    ]
+  },
+
+  Belgium: {
+    name: "Belgium",
+    flag: "🇧🇪",
+    lat: 51.22, lng: 4.40,
+    visited: "Antwerp",
+    intro: "Antwerp, the port city on the Scheldt: a railway station built like a cathedral, a Renaissance city hall, a castle gate older than the city around it, and a cathedral spire that still rules the skyline.",
+    photos: [
+      {
+        src: "photos/belgium/antwerpen-centraal.jpg",
+        title: "Antwerpen-Centraal Station",
+        location: "Antwerp",
+        year: "1895–1905",
+        story: [
+          "Antwerp's central station was built between 1895 and 1905 to designs by Bruges architect Louis Delacenserie, and opened on 11 August 1905. The \"ANNO MCMV\" carved beside the clock means just that: the year 1905.",
+          "With its stone waiting hall under a towering dome, it earned the nickname \"the railway cathedral\". Behind it, engineer Clément Van Bogaert's iron-and-glass train shed is about 185 metres long. Below the clock sits Antwerp's coat of arms, a castle beneath a crown, framed by golden horns of plenty.",
+          "It came close to being demolished more than once in the 20th century and was damaged by V-2 rockets in the Second World War. Between 1998 and 2007 it was rebuilt into a through station with tunnels and four levels. In 2014 Mashable ranked it the most beautiful railway station in the world."
+        ]
+      },
+      {
+        src: "photos/belgium/stadhuis-brabo.jpg",
+        title: "City Hall & Brabo Fountain",
+        location: "Grote Markt, Antwerp",
+        year: "1561–1565 · fountain 1887",
+        story: [
+          "Antwerp City Hall was built between 1561 and 1565, led by Cornelis Floris de Vriendt. Its blend of Flemish and Italian Renaissance became a model for city halls across northern Europe. It was burned to a shell during the Spanish Fury of 1576 and rebuilt; after a four-year restoration it reopened in June 2022. It is part of the UNESCO-listed Belfries of Belgium and France.",
+          "In front stands Jef Lambeaux's Brabo Fountain of 1887. Legend says the giant Druon Antigoon demanded tolls from ships on the Scheldt and cut off the hand of anyone who refused to pay, until the Roman soldier Silvius Brabo cut off the giant's hand and threw it into the river.",
+          "That legend gives a folk explanation of the city's name, \"hand werpen\", to throw a hand. Historians prefer a less dramatic origin: \"aan de werpen\", a settlement on raised ground by the water."
+        ]
+      },
+      {
+        src: "photos/belgium/fortunata-antverpia.jpg",
+        title: "Het Steen · Fortunata Antverpia",
+        location: "Steenplein, Antwerp",
+        year: "c. 1200–1225 · restored 1887–1890",
+        story: [
+          "Het Steen is Antwerp's oldest building: the gatehouse of a ducal castle built around 1200–1225 on the bank of the Scheldt. Charles V had it rebuilt around 1520 and gave it to the city in 1549. From 1303 to 1827 it served as a prison.",
+          "The tower in my photo belongs to the neo-Gothic restoration of 1887–1890, which added the stepped gable, the timber-framed top and the row of arches on corbels. The painted relief shows the arms of the burgraviate of Antwerp, a castle beneath a black double-headed eagle, held by a knight and a woman, with the ribbon \"Fortunata Antverpia\", \"fortunate Antwerp\".",
+          "Most of the castle was torn down in the 19th century. Het Steen later housed the city's maritime museum, and after a renovation it reopened in 2021 as a visitor centre."
+        ]
+      },
+      {
+        src: "photos/belgium/willem-elsschot.jpg",
+        focus: "74% 50%",   // keep the statue in frame when the photo is cropped
+        title: "Willem Elsschot Statue",
+        location: "Mechelseplein, Antwerp",
+        year: "1994",
+        story: [
+          "This seated bronze by Wilfried Pas, put up in 1994, honours Willem Elsschot, the pen name of Antwerp writer Alfons de Ridder (1882–1960). It sits on Mechelseplein, in front of today's Antwerp Management School.",
+          "Elsschot wrote sharp, compact novels such as Villa des Roses (1913), Lijmen (1924) and Kaas (1933). He also ran his own advertising agency for most of his life, a trade he openly said he disliked, and it supplied material for his satire.",
+          "His most quoted lines are about the gap between wishes and life: \"between dream and deed stand laws in the way, and practical objections\"."
+        ]
+      },
+      {
+        src: "photos/belgium/cathedral.jpg",
+        title: "Cathedral of Our Lady",
+        location: "Antwerp",
+        year: "1352–1521",
+        story: [
+          "Antwerp's Cathedral of Our Lady was built between 1352 and 1521 and was never fully finished. Only the north tower was completed: at 123 metres it is the tallest church tower in the Benelux. The south tower was abandoned partway up.",
+          "The church survived a great fire in 1533 and the iconoclasm of 1566. Inside hang four works by Rubens, including The Raising of the Cross and The Descent from the Cross. French troops carried both off to Paris, and they came back in the 19th century.",
+          "Legend has it that Emperor Charles V said the spire should be kept under glass. The tower is part of the UNESCO-listed Belfries of Belgium and France, and from almost any street in the old town you can see it rising over the rooftops, just as in this photo."
         ]
       }
     ]

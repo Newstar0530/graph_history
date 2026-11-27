@@ -312,7 +312,7 @@
       el.className = "thumb";
       el.dataset.i = i;
       el.setAttribute("aria-label", p.title);
-      el.innerHTML = `<img src="${p.src}" alt="" draggable="false"><figcaption>${p.title}</figcaption>`;
+      el.innerHTML = `<img src="${p.src}" alt="" draggable="false"${p.focus ? ` style="object-position:${p.focus}"` : ""}><figcaption>${p.title}</figcaption>`;
       attachFallback(el.querySelector("img"), p);
       el.dataset.ox = cx;
       el.dataset.oy = cy;
@@ -442,6 +442,7 @@
 
     const img = $("modal-img");
     img.src = p.src;
+    img.style.objectPosition = p.focus || "";   // optional per-photo crop focus, e.g. "75% 50%"
     img.alt = p.title;
     attachFallback(img, p);
     $("modal-kicker").innerHTML = `${flagImg(TRAVELS[current])} ${[p.location, p.year].filter(Boolean).join("  ·  ")}`;
